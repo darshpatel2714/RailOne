@@ -1,0 +1,24 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.melos_tool/
+build/
+coverage/
+
+# Platform artifacts
+android/
+ios/
+linux/
+macos/
+windows/
+web/
+
+# IDE
+.idea/
+.vscode/
+
+# Firebase
+**/google-services.json
+**/GoogleService-Info.plist
+firebase_app_id_file.json

@@ -1,0 +1,19 @@
+[
+  {
+    "ticketId": "GRV-5001",
+    "category": "Cleanliness",
+    "description": "Coach A1 washroom not clean",
+    "status": "Open",
+    "submittedBy": "user_001",
+    "submittedAt": "2025-07-30T11:45:00Z"
+  },
+  {
+    "ticketId": "GRV-5002",
+    "category": "Catering",
+    "description": "Food quality below expectation at NDLS",
+    "status": "Resolved",
+    "submittedBy": "user_002",
+    "submittedAt": "2025-07-15T10:00:00Z",
+    "resolvedAt": "2025-07-16T15:20:00Z"
+  }
+]
