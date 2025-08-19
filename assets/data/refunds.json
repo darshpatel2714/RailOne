@@ -1,0 +1,19 @@
+[
+  {
+    "requestId": "RFD-1001",
+    "pnr": "4219034567",
+    "reason": "Train delayed by more than 3 hours",
+    "amount": 750.0,
+    "status": "Pending",
+    "requestedAt": "2025-08-01T08:00:00Z"
+  },
+  {
+    "requestId": "RFD-1002",
+    "pnr": "4132087654",
+    "reason": "Passenger cancelled",
+    "amount": 250.0,
+    "status": "Approved",
+    "requestedAt": "2025-07-20T12:30:00Z",
+    "approvedAt": "2025-07-21T09:10:00Z"
+  }
+]

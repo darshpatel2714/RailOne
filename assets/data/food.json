@@ -1,0 +1,24 @@
+[
+  {
+    "vendorId": "V001",
+    "vendorName": "TasteRail Foods",
+    "stations": ["NDLS", "AGC", "BPL"],
+    "menu": [
+      { "itemId": "M101", "itemName": "Veg Thali", "price": 180 },
+      { "itemId": "M102", "itemName": "Paneer Wrap", "price": 120 },
+      { "itemId": "M103", "itemName": "Masala Tea", "price": 30 }
+    ],
+    "rating": 4.3
+  },
+  {
+    "vendorId": "V002",
+    "vendorName": "Express Bites",
+    "stations": ["MMCT", "ST", "BRD"],
+    "menu": [
+      { "itemId": "M201", "itemName": "Chicken Biryani", "price": 220 },
+      { "itemId": "M202", "itemName": "Egg Curry Rice", "price": 160 },
+      { "itemId": "M203", "itemName": "Coffee", "price": 40 }
+    ],
+    "rating": 4.0
+  }
+]

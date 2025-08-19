@@ -1,0 +1,29 @@
+[
+  {
+    "pnr": "4219034567",
+    "trainNumber": "12951",
+    "trainName": "Rajdhani Express",
+    "journeyDate": "2025-08-15",
+    "from": "MMCT",
+    "to": "NDLS",
+    "passengers": [
+      { "name": "Amit Sharma", "age": 32, "gender": "M", "coach": "A1", "berth": "23 LB", "status": "CNF" },
+      { "name": "Riya Sharma", "age": 29, "gender": "F", "coach": "A1", "berth": "24 UB", "status": "CNF" }
+    ],
+    "bookingStatus": "Confirmed",
+    "updatedAt": "2025-08-01T10:00:00Z"
+  },
+  {
+    "pnr": "4132087654",
+    "trainNumber": "12001",
+    "trainName": "Shatabdi Express",
+    "journeyDate": "2025-08-10",
+    "from": "NDLS",
+    "to": "BPL",
+    "passengers": [
+      { "name": "Rohan Verma", "age": 40, "gender": "M", "coach": "C2", "berth": "14 WS", "status": "CNF" }
+    ],
+    "bookingStatus": "Confirmed",
+    "updatedAt": "2025-08-01T09:50:00Z"
+  }
+]
